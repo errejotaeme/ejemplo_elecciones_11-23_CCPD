@@ -2,13 +2,13 @@
 
 Las tablas utilizadas las contruí en base a: 
 
-- El informe sobre los [resultados provisorios](https://resultados.mininterior.gob.ar/) de las Elecciones Presidenciales desde el 2011 hasta el 2023 *(generales y segundas vueltas)*, donde los votos blancos, nulos e impugnados se registran como porcentajes.
+- El informe sobre los [resultados provisorios](https://resultados.mininterior.gob.ar/) de las Elecciones Presidenciales desde el 2011 hasta el 2023 *(generales y segundas vueltas)*, donde los votos en blanco, nulos e impugnados se registran como porcentajes.
 
 - Las **estimaciones de población** registradas en las [estadísticas históricas](https://www.indec.gob.ar/indec/web/Institucional-Indec-InformacionDeArchivo-8) proyectadas por el INDEC, publicadas en 2013.
 
 Los resultados originales los trabajé en `GIMP`, utilizando como fondo una textura obtenida en [TextureLabs](https://texturelabs.org/textures/paper_310/).
 
-En el [repositorio original](https://github.com/errejotaeme/diagramas_de_potencia) de la herramienta se pueden ver otros ejemplos de uso.
+En el [repositorio original](https://github.com/errejotaeme/diagramas_de_potencia) de la herramienta se pueden ver otros ejemplos y formas de uso.
 
 
 # **Resultados**
