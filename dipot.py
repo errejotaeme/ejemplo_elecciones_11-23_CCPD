@@ -823,7 +823,7 @@ class DiagramaDePotencia:
         return self._paletas.get(paleta, paleta_defecto)
 
         
-    def _graficar_diagrama(
+    def graficar_diagrama(
         self,         
         ancho_tam_fig: int = 10,
         alto_tam_fig: int = 10,
